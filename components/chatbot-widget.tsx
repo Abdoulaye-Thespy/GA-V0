@@ -146,7 +146,7 @@ function TypingAnimation() {
         <span className="h-2 w-2 rounded-full bg-gold animate-bounce" style={{ animationDelay: "300ms" }} />
       </div>
       <span className="ml-2 text-sm text-muted-foreground animate-pulse">
-        En train d'écrire...
+        En train d&apos;écrire...
       </span>
     </div>
   )
