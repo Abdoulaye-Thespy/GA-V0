@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { Plus_Jakarta_Sans } from "next/font/google"
+import ChatbotWidget from "@/components/chatbot-widget"
 import "./globals.css"
 
 // Métadonnées SEO pour le site
@@ -28,6 +29,7 @@ export default function RootLayout({
     <html lang="fr" className={`${plusJakarta.variable} bg-background`}>
       <body>
         {children}
+        <ChatbotWidget />
       </body>
     </html>
   )
